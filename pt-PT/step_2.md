@@ -1,6 +1,6 @@
 ## Processo de recrutamento
 
-Normalmente, cabe ao organizador do clube recrutar e integrar novos voluntários. From time to time, volunteers may be involved in this process to help the club organiser, in particular to help guide the new volunteer in their first session.
+Normalmente, cabe ao organizador do clube recrutar e integrar novos voluntários. Ocasionalmente, podem estar envolvidos voluntários neste processo para ajudar o organizador do clube, em particular para ajudar a orientar o novo voluntário na sua primeira sessão.
 
 ![Three volunteers standing.](images/safeguarding-m1-s2.png)
 
