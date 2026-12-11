@@ -1,9 +1,9 @@
 <div class="site-warning" role="alert" dir="ltr" style="box-sizing: border-box; width: 100%; padding: 20px; border: 1px solid #ffecb5; border-radius: 4px; background-color: #fff3cd; color: #664d03; direction: ltr; text-align: left;">
-  <p>The english version of this course has now moved to the <a href="https://training-hub.raspberrypi.org/en/courses/safeguarding">training hub</a>.</p>
+  <p>A versão em inglês deste curso foi transferida para o <a href="https://training-hub.raspberrypi.org/en/courses/safeguarding">training hub</a>.</p>
 
-  <p>This course is available in 12 other languages.</p>
+  <p>Este curso está disponível em mais 12 línguas.</p>
 
-  <p>To take this safeguarding course in another language, select one of the links below.</p>
+  <p>Para frequentar este curso de salvaguarda noutro idioma, escolhe uma das ligações abaixo.</p>
 
   <ul dir="ltr" style="direction: ltr; text-align: left;">
     <li><a href="https://projects.raspberrypi.org/ar-SA/projects/safeguarding-module/0">اللغة العربية</a></li>
