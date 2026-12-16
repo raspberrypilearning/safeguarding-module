@@ -14,12 +14,12 @@ Um processo de recrutamento facilita a identificação dos voluntários que não
 Esta é uma breve descrição destinada a explicar aos potenciais voluntários em que consiste a função, e a dar uma visão geral do vosso clube. Pode tratar-se de uma breve descrição no vosso site ou de um perfil do clube sobre o papel de um voluntário. Deve incluir:
 
 * O que acontece numa sessão típica?
-* How often does your club run and for how long?
-* How much time do you require from your volunteers?
+* Com que frequência e durante quanto tempo se reúne o teu clube?
+* Quanto tempo pedem aos vossos voluntários?
 
-### 2. Application form
+### 2. Formulário de candidatura
 
-This can be an online form with a few short questions. You should ask for a referee if possible and any relevant skills that may be useful in your club. Information from the application form, such as contact information, will be useful should this potential volunteer join the club.
+Pode ser um formulário online com algumas perguntas breves. Se possível, deves pedir uma referência e indicar quaisquer competências relevantes que possam ser úteis no teu clube. Information from the application form, such as contact information, will be useful should this potential volunteer join the club.
 
 **Note**: If you are in a Code Club, instead of an application form you should encourage potential volunteers to register through our website [codeclub.org](https://codeclub.org/en/mentor){:target='_blank'}.
 
