@@ -13,7 +13,7 @@ Um processo de recrutamento facilita a identificação dos voluntários que não
 
 Esta é uma breve descrição destinada a explicar aos potenciais voluntários em que consiste a função, e a dar uma visão geral do vosso clube. Pode tratar-se de uma breve descrição no vosso site ou de um perfil do clube sobre o papel de um voluntário. Deve incluir:
 
-* What happens in a typical session?
+* O que acontece numa sessão típica?
 * How often does your club run and for how long?
 * How much time do you require from your volunteers?
 
