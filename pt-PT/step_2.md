@@ -4,14 +4,14 @@ Normalmente, cabe ao organizador do clube recrutar e integrar novos voluntários
 
 ![Three volunteers standing.](images/safeguarding-m1-s2.png)
 
-It is important to recognise that not every volunteer who is interested in helping out at your club may be appropriate or a match.
+É importante reconhecer que nem todos os voluntários interessados em ajudar no vosso clube podem ser adequados ou compatíveis.
 
-A recruitment process makes it easier to identify volunteers who are not a fit for the club. Here is an example of a recruitment process.
+Um processo de recrutamento facilita a identificação dos voluntários que não se adequam ao clube. Eis um exemplo de um processo de recrutamento.
 
-### 1. Volunteer description
+### 1. Descrição do voluntariado
 
 
-This is a short description to tell potential volunteers what the role involves and to give a broad overview of your club. This could be a brief description on your website or a club profile of a volunteer's role. It should include:
+Esta é uma breve descrição destinada a explicar aos potenciais voluntários em que consiste a função, e a dar uma visão geral do vosso clube. Pode tratar-se de uma breve descrição no vosso site ou de um perfil do clube sobre o papel de um voluntário. Deve incluir:
 
 * What happens in a typical session?
 * How often does your club run and for how long?
