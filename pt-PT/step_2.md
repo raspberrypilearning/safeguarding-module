@@ -21,13 +21,13 @@ Esta é uma breve descrição destinada a explicar aos potenciais voluntários e
 
 Pode ser um formulário online com algumas perguntas breves. Se possível, deves pedir uma referência e indicar quaisquer competências relevantes que possam ser úteis no teu clube. As informações do formulário de candidatura, tais como os dados de contacto, serão úteis caso este potencial voluntário integre o clube.
 
-**Note**: If you are in a Code Club, instead of an application form you should encourage potential volunteers to register through our website [codeclub.org](https://codeclub.org/en/mentor){:target='_blank'}.
+**Nota**: Se fazes parte de um Code Club, em vez de um formulário de candidatura, deves incentivar os potenciais voluntários a inscreverem-se através do nosso site [codeclub.org](https://codeclub.org/en/mentor){:target='_blank'}.
 
-### 3. Informal meeting or interview
+### 3. Reunião informal ou entrevista
 
-Invite the person to the club so you can meet with them and they can learn more about the club environment. If your club is running activities online, then you can meet remotely. It should be a casual meeting, but it should give the current club volunteers and the potential volunteer the chance to make a decision about whether they want the potential volunteer to go ahead with volunteering. This will also allow current club volunteers and the potential volunteer to see if they can work together well in the club setting. If you are starting your club for the first time, you should set up an informal meeting with your potential volunteer before your first session.
+Convide a pessoa para o clube, para poderem encontrar-se e para poder conhecer melhor o ambiente do clube. Se o vosso clube estiver a realizar atividades online, podem reunir-se à distância. Deve ser um encontro informal, mas deve dar aos atuais voluntários do clube e ao potencial voluntário a oportunidade de decidirem se querem que este último avance com o voluntariado. Isto também vai permitir que, os atuais voluntários do clube e o potencial voluntário, verifiquem se conseguem trabalhar bem em conjunto no âmbito do clube. Se estiveres a criar o teu clube pela primeira vez, deves marcar um encontro informal com o teu potencial voluntário antes da primeira sessão.
 
-### 4. Background checks (dependent on region)
+### 4. Verificação de antecedentes (dependendo da região)
 
 Background checks are useful for voluntary coding clubs; in some regions a background check is mandatory to work with young people. We understand that in some regions it is more difficult to access background checks or that it may be expensive, so that is why reference checks and utilising the rest of the volunteer recruitment process is important.
 
