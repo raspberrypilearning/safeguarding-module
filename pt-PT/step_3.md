@@ -1,4 +1,4 @@
-## Induction of new volunteers
+## Integração de novos voluntários
 
 When you first meet a volunteer, there will be some induction requirements. This includes recognising the desirable characteristics for volunteers; while a volunteer may not have all these traits, they should definitely have at least one.
 
