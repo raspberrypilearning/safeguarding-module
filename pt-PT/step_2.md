@@ -2,7 +2,7 @@
 
 Normalmente, cabe ao organizador do clube recrutar e integrar novos voluntários. Ocasionalmente, podem estar envolvidos voluntários neste processo para ajudar o organizador do clube, em particular para ajudar a orientar o novo voluntário na sua primeira sessão.
 
-![Three volunteers standing.](images/safeguarding-m1-s2.png)
+![Três voluntários de pé.](images/safeguarding-m1-s2.png)
 
 É importante reconhecer que nem todos os voluntários interessados em ajudar no vosso clube podem ser adequados ou compatíveis.
 
@@ -29,18 +29,18 @@ Convide a pessoa para o clube, para poderem encontrar-se e para poder conhecer m
 
 ### 4. Verificação de antecedentes (dependendo da região)
 
-Background checks are useful for voluntary coding clubs; in some regions a background check is mandatory to work with young people. We understand that in some regions it is more difficult to access background checks or that it may be expensive, so that is why reference checks and utilising the rest of the volunteer recruitment process is important.
+A verificação de antecedentes é útil para clubes de programação voluntários; em algumas regiões, essa verificação é obrigatória para quem trabalha com os mais novos. Compreendemos que, em algumas regiões, é mais difícil ou dispendioso realizar verificações de antecedentes, pelo que a verificação de referências e a utilização das restantes etapas do processo de recrutamento de voluntários são importantes.
 
-### 5. Referees (optional)
+### 5. Referências (opcional)
 
-It can be really useful to ask for referees and to check those references to determine if a volunteer is suitable to work with young people and/or vulnerable adults.
+Pode ser realmente útil pedir referências e verificá-las, para determinar se um voluntário é adequado para trabalhar com jovens e/ou adultos vulneráveis.
 
-If you have your own application form, you could use this as a space to ask for details of referees. If you haven’t collected referees in the application form, you can ask for them after the informal meeting. Referees can be colleagues, teachers, lecturers, or a friend who knows the potential volunteer well. Volunteers can be referred to the club by another existing club volunteer, this person can also act as a referee.
+Se tiveres o teu próprio formulário de candidatura, podes utilizá-lo como um espaço para solicitar informações de contacto de referências. Se não tiveres incluído referências no formulário de candidatura, podes solicitá-las após a reunião informal. As pessoas que fornecem as referências podem ser colegas, professores, docentes ou um amigo que conheça bem o potencial voluntário. Os voluntários podem ser indicados ao clube por outro voluntário já integrado no clube; podendo esta pessoa também funcionar como referência.
 
-**Tip**: When you check references, it is often best to phone the referee as people may be inclined to give a more honest perspective than in writing.
+**Dica**: Ao verificar referências, muitas vezes é melhor contactar a pessoa por telefone, visto que pode estar mais propensa a dar uma perspetiva mais honesta ao telefone do que por escrito.
 
 --- save ---
 
 <p style="border-left: solid; border-width:10px; border-color: #0faeb0; background-color: aliceblue; padding: 10px;">
-Ensure you're <span style="color: #0faeb0">logged into your Raspberry Pi Foundation account</span> to save your progress, otherwise your completion will not be recorded. Use the 'Log in' link in the navigation menu to log in.
+Certifica-te que tens <span style="color: #0faeb0">sessão iniciada na tua conta da Raspberry Pi Foundation</span> para guardar o teu progresso; caso contrário, a conclusão não será registada. Usa a ligação "Iniciar sessão" no menu de navegação para iniciares sessão.
 </p>
