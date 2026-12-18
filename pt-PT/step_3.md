@@ -1,6 +1,6 @@
 ## Integração de novos voluntários
 
-When you first meet a volunteer, there will be some induction requirements. This includes recognising the desirable characteristics for volunteers; while a volunteer may not have all these traits, they should definitely have at least one.
+Quando conheceres um voluntário pela primeira vez, haverá alguns requisitos de integração. This includes recognising the desirable characteristics for volunteers; while a volunteer may not have all these traits, they should definitely have at least one.
 
 ![An adult volunteer.](images/safeguarding-m1-s3.png){:width="400px"}.
 ### 1. Training identification
