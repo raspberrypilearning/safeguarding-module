@@ -19,7 +19,7 @@ Esta é uma breve descrição destinada a explicar aos potenciais voluntários e
 
 ### 2. Formulário de candidatura
 
-Pode ser um formulário online com algumas perguntas breves. Se possível, deves pedir uma referência e indicar quaisquer competências relevantes que possam ser úteis no teu clube. Information from the application form, such as contact information, will be useful should this potential volunteer join the club.
+Pode ser um formulário online com algumas perguntas breves. Se possível, deves pedir uma referência e indicar quaisquer competências relevantes que possam ser úteis no teu clube. As informações do formulário de candidatura, tais como os dados de contacto, serão úteis caso este potencial voluntário integre o clube.
 
 **Note**: If you are in a Code Club, instead of an application form you should encourage potential volunteers to register through our website [codeclub.org](https://codeclub.org/en/mentor){:target='_blank'}.
 
