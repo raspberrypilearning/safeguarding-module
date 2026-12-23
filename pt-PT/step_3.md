@@ -11,7 +11,7 @@ Se tiverem vários voluntários no vosso clube, também podem organizar algumas 
 
 ### 2. Seleção
 
-O novo voluntário parece ser uma boa escolha para o vosso clube? Get in touch with them and let them know when your next session is to see if they can attend. If you are just starting your club for the first time, maybe consider having an informal meeting with all your volunteers to create a plan for your first session. If there are any concerns during the recruitment process of the volunteer, you may want to tell them that they are not a good fit. If you are unsure, you can get in touch with the Raspberry Pi Foundation for advice.
+O novo voluntário parece ser uma boa escolha para o vosso clube? Entra em contacto com eles e informa-os quando será a tua próxima sessão, para ver se podem comparecer. Se estiveres a começar o teu clube pela primeira vez, talvez seja boa ideia organizar uma reunião informal com todos os voluntários para elaborar um plano para a primeira sessão. If there are any concerns during the recruitment process of the volunteer, you may want to tell them that they are not a good fit. If you are unsure, you can get in touch with the Raspberry Pi Foundation for advice.
 
 ### 3. First club buddy
 
