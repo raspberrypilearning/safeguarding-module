@@ -2,7 +2,7 @@
 
 Quando conheceres um voluntário pela primeira vez, haverá alguns requisitos de integração. Isto inclui reconhecer as características desejáveis nos voluntários; embora um voluntário possa não possuir todas estas características, deve, sem dúvida, possuir pelo menos uma.
 
-![An adult volunteer.](images/safeguarding-m1-s3.png){:width="400px"}.
+![Um voluntário adulto.](images/safeguarding-m1-s3.png){:width="400px"}.
 ### 1. Identificação de formação
 
 Se os teus voluntários pretenderem receber mais formação ou apoio, podes encaminhá-los para os [cursos online gratuitos](https://www.edx.org/school/raspberrypifoundation?utm_medium=website&utm_source=rpf-homepage){:target='_blank'} disponibilizados pela Raspberry Pi Foundation.
@@ -44,5 +44,5 @@ Contar com voluntários com estas características é desejável para tornar o v
 --- save ---
 
 <p style="border-left: solid; border-width:10px; border-color: #0faeb0; background-color: aliceblue; padding: 10px;">
-Ensure you're <span style="color: #0faeb0">logged into your Raspberry Pi Foundation account</span> to save your progress, otherwise your completion will not be recorded. Use the 'Log in' link in the navigation menu to log in.
+Certifica-te que tens <span style="color: #0faeb0">sessão iniciada na tua conta da Raspberry Pi Foundation</span> para guardar o teu progresso; caso contrário, a conclusão não será registada. Usa a ligação "Iniciar sessão" no menu de navegação para iniciares sessão.
 </p>
