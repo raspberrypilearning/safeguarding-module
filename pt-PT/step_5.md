@@ -1,1 +1,1 @@
-## Code of behaviour quiz
+## Quiz código de conduta
