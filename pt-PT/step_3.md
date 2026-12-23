@@ -1,17 +1,17 @@
 ## Integração de novos voluntários
 
-Quando conheceres um voluntário pela primeira vez, haverá alguns requisitos de integração. This includes recognising the desirable characteristics for volunteers; while a volunteer may not have all these traits, they should definitely have at least one.
+Quando conheceres um voluntário pela primeira vez, haverá alguns requisitos de integração. Isto inclui reconhecer as características desejáveis nos voluntários; embora um voluntário possa não possuir todas estas características, deve, sem dúvida, possuir pelo menos uma.
 
 ![An adult volunteer.](images/safeguarding-m1-s3.png){:width="400px"}.
-### 1. Training identification
+### 1. Identificação de formação
 
-If your volunteers would like some further training or support, you can direct them to the [free online courses](https://www.edx.org/school/raspberrypifoundation?utm_medium=website&utm_source=rpf-homepage){:target='_blank'} that are provided by the Raspberry Pi Foundation.
+Se os teus voluntários pretenderem receber mais formação ou apoio, podes encaminhá-los para os [cursos online gratuitos](https://www.edx.org/school/raspberrypifoundation?utm_medium=website&utm_source=rpf-homepage){:target='_blank'} disponibilizados pela Raspberry Pi Foundation.
 
-If you have several volunteers in your club, you could also arrange some sessions between yourselves to share knowledge and try out new programmes and projects together. This will help increase the confidence of your volunteers on what they are covering in the club.
+Se tiverem vários voluntários no vosso clube, também podem organizar algumas sessões entre vocês, para partilhar conhecimentos e experimentar novos programas e projetos em conjunto. Isto ajudará a aumentar a confiança dos voluntários em relação ao conteúdo que estão a abordar no clube.
 
-### 2. Selection
+### 2. Seleção
 
-Does the new volunteer seem like a good fit for your club? Get in touch with them and let them know when your next session is to see if they can attend. If you are just starting your club for the first time, maybe consider having an informal meeting with all your volunteers to create a plan for your first session. If there are any concerns during the recruitment process of the volunteer, you may want to tell them that they are not a good fit. If you are unsure, you can get in touch with the Raspberry Pi Foundation for advice.
+O novo voluntário parece ser uma boa escolha para o vosso clube? Get in touch with them and let them know when your next session is to see if they can attend. If you are just starting your club for the first time, maybe consider having an informal meeting with all your volunteers to create a plan for your first session. If there are any concerns during the recruitment process of the volunteer, you may want to tell them that they are not a good fit. If you are unsure, you can get in touch with the Raspberry Pi Foundation for advice.
 
 ### 3. First club buddy
 
