@@ -25,21 +25,21 @@ Pensa em três características que procuras em novos voluntários e, de seguida
 
 --- hint ---
 
-* Positivo
-* Criativo
+* Positivo/a
+* Criativo/a
 * Acessível
-* Solidário
-* Empenhado
-* Cooperativo
-* Encouraging
+* Solidário/a
+* Empenhado/a
+* Cooperativo/a
+* Encorajador/a
 
 --- /hint ---
 
 --- /hints ---
 
-Did your answers match some of our desirable characteristics?
+As tuas respostas corresponderam a algumas das nossas características desejáveis?
 
-Having volunteers with these traits is desirable to make your club a fun and safe space for all young people.
+Contar com voluntários com estas características é desejável para tornar o vosso clube num espaço divertido e seguro para todos os jovens.
 
 --- save ---
 
