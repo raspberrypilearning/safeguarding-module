@@ -11,26 +11,26 @@ Se tiverem vários voluntários no vosso clube, também podem organizar algumas 
 
 ### 2. Seleção
 
-O novo voluntário parece ser uma boa escolha para o vosso clube? Entra em contacto com eles e informa-os quando será a tua próxima sessão, para ver se podem comparecer. Se estiveres a começar o teu clube pela primeira vez, talvez seja boa ideia organizar uma reunião informal com todos os voluntários para elaborar um plano para a primeira sessão. If there are any concerns during the recruitment process of the volunteer, you may want to tell them that they are not a good fit. If you are unsure, you can get in touch with the Raspberry Pi Foundation for advice.
+O novo voluntário parece ser uma boa escolha para o vosso clube? Entra em contacto com eles e informa-os quando será a tua próxima sessão, para ver se podem comparecer. Se estiveres a começar o teu clube pela primeira vez, talvez seja boa ideia organizar uma reunião informal com todos os voluntários para elaborar um plano para a primeira sessão. Se surgirem quaisquer dúvidas durante o processo de recrutamento do voluntário, talvez seja melhor dizer-lhe que não é a pessoa adequada para o cargo. Se tiveres dúvidas, podes contactar a Raspberry Pi Foundation para obter orientação.
 
-### 3. First club buddy
+### 3. Primeiro amigo do clube
 
-Parabéns! You have successfully recruited a new volunteer for your club. For their first session, remember they will need some help to get started and to get to know the children. If you have several volunteers at your club, try to pair them up with an experienced volunteer. We wouldn’t advise making new volunteers run a session on their first club visit as it may be intimidating to a new joiner. It's a good idea to put volunteers into pairs so they can plan and run the session together and learn from each other.
+Parabéns! Recrutaste com sucesso um novo voluntário para o teu clube. Na primeira sessão, lembra-te que vão precisar de alguma ajuda para começar e para conhecerem as crianças. Se houver vários voluntários no vosso clube, tenta agrupá-los com um voluntário experiente. Não aconselhamos que os novos voluntários conduzam uma sessão na sua primeira visita ao clube, pois pode ser intimidante para um novo membro. É uma boa ideia agrupar os voluntários em pares, para que possam planear e conduzir a sessão em conjunto e aprender uns com os outros.
 
-### The right volunteer
+### O voluntário certo
 
-Think about three characteristics you look for in new volunteers and then click on the hint below to see some of our desirable characteristics.
+Pensa em três características que procuras em novos voluntários e, de seguida, clica na dica abaixo para veres algumas das características que consideramos desejáveis.
 
 --- hints ---
 
 --- hint ---
 
-* Positive
+* Positivo
 * Criativo
-* Approachable
-* Supportive
-* Committed
-* Colaboradora
+* Acessível
+* Solidário
+* Empenhado
+* Cooperativo
 * Encouraging
 
 --- /hint ---
